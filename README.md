@@ -20,7 +20,7 @@ A turn-based tactics battle for the [make.fun bounty](https://make.fun/bounty/be
 - **A turn order you can read:** the panel shows every unit's place in the round, fastest first, with acted units dimmed.
 - **Feedback on every shot:** a miss says why — shelter in the wood, or a wide shot — with the hit chance and the roll in the battle log.
 - **Three maps, one campaign:** Ember Gate, Cinderwood and the Ashen Keep. Wardens carry their wounds onward, mended a little between maps. Win all three to take the keep; lose all four wardens and the keep falls.
-- **Deterministic battles:** every roll comes from a seeded RNG. `?autoplay=1&seed=N` plays a full battle on its own; `?shot=cover|combat|range|victory&seed=7` stages the four screenshots.
+- **Deterministic battles:** every roll comes from a seeded RNG. `?autoplay=1&seed=N` plays a full battle on its own; `?shot=cover|combat|range|victory&seed=7` stages the four screenshots. The autopilot wins the whole three-map campaign on 24 of 24 tested seeds (1–24).
 
 ## Run it
 

@@ -297,6 +297,7 @@ export function boot() {
   // Test hooks: the play-test harness reads the battle through these.
   window.__emberkeep = {
     state,
+    seed: () => state.seed,
     result: () => state.result,
     screen: () => state.screen,
     map: () => state.mapIndex,

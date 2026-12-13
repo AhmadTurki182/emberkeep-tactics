@@ -22,9 +22,19 @@ export function makeRng(seed) {
   };
 }
 
-/** Parse ?seed= from the page URL; fall back to 7. */
+/** Parse ?seed= from the page URL; fall back to 7. A word works too: it is hashed. */
 export function seedFromUrl(search) {
   const params = new URLSearchParams(search || '');
-  const raw = Number(params.get('seed'));
-  return Number.isFinite(raw) && raw > 0 ? Math.floor(raw) : 7;
+  const raw = params.get('seed');
+  const num = Number(raw);
+  if (Number.isFinite(num) && num > 0) return Math.floor(num);
+  if (raw) {
+    let h = 2166136261;
+    for (let i = 0; i < raw.length; i += 1) {
+      h ^= raw.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0) || 7;
+  }
+  return 7;
 }

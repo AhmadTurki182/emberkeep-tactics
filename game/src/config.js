@@ -10,7 +10,8 @@ export const VIEW_W = BOARD_W + PANEL_W; // 1280
 export const VIEW_H = 720;
 
 // Terrain kinds. Forest shelters (+15 defence), hill steadies aim (+10 hit, +1 range),
-// water blocks movement and sight; plain is open ground.
+// water blocks movement and sight; an ember pit leaves its defender exposed (+5 hit
+// against whoever stands in it). Plain is open ground.
 export const TERRAIN = {
   plain: { name: 'Meadow', defence: 0, hitBonus: 0, rangeBonus: 0, blocksMove: false, blocksSight: false, base: '#5d7a43', alt: '#55703d' },
   forest: { name: 'Emberwood', defence: 15, hitBonus: 0, rangeBonus: 0, blocksMove: false, blocksSight: false, base: '#2f5d33', alt: '#2a522e' },
